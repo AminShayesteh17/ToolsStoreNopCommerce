@@ -1,0 +1,5 @@
+.product-grid .item-box .picture a:before,
+.product-list .item-box .picture a:before,
+.mini-shopping-cart .picture a:before {
+  padding-top: 102%;
+}
